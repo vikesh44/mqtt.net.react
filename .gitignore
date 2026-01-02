@@ -1,0 +1,8 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/src/SensorSimulator/.vs
+/src/SensorSimulator/bin
+/src/SensorSimulator/obj
+/web/node_modules
